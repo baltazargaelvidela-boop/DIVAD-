@@ -1,0 +1,263 @@
+{
+  "common": {
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "continue": "Continuar",
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "welcome": "Bem-vindo",
+    "getStarted": "Começar",
+    "signIn": "Entrar",
+    "signOut": "Sair",
+    "logout": "Logout",
+    "settings": "Configurações"
+  },
+  "nav": {
+    "howItWorks": "Como Funciona",
+    "features": "Características",
+    "safety": "Segurança"
+  },
+  "landing": {
+    "hero": {
+      "title": "Conexões Potencializadas por IA para o Futuro",
+      "subtitle": "DIVAD usa inteligência artificial avançada para conectar você baseado na personalidade e interesses compartilhados. Conecte-se autenticamente, revele-se quando estiver pronto.",
+      "startMatching": "Começar Correspondência IA",
+      "watchDemo": "Ver IA em Ação"
+    },
+    "howItWorks": {
+      "title": "Como Funciona",
+      "subtitle": "Passos simples para conexões significativas",
+      "step1": {
+        "title": "Perfil Anônimo",
+        "description": "Crie seu perfil com interesses e traços de personalidade. Nenhuma foto necessária - sua mente é o que importa."
+      },
+      "step2": {
+        "title": "Correspondência Inteligente",
+        "description": "Nosso algoritmo conecta você baseado em compatibilidade de personalidade e interesses compartilhados, não aparência."
+      },
+      "step3": {
+        "title": "Conversas Seguras",
+        "description": "Converse com segurança e revele fotos apenas quando ambas as pessoas estiverem prontas. Construa confiança através de conversas significativas."
+      }
+    },
+    "features": {
+      "title": "Construído para Conexões Significativas",
+      "subtitle": "Características projetadas para priorizar personalidade sobre aparência",
+      "anonymousProfiles": {
+        "title": "Perfis Anônimos",
+        "description": "Comece conversas sem a pressão da aparência física. Deixe sua personalidade brilhar primeiro."
+      },
+      "personalityMatching": {
+        "title": "Correspondência de Personalidade",
+        "description": "Algoritmo avançado que corresponde baseado em interesses, valores e compatibilidade de personalidade."
+      },
+      "mutualConsent": {
+        "title": "Consentimento Mútuo",
+        "description": "Fotos são reveladas apenas quando ambas as pessoas concordam. Construa confiança antes de compartilhar detalhes pessoais."
+      },
+      "secureMessaging": {
+        "title": "Mensagens Seguras",
+        "description": "Conversas criptografadas de ponta a ponta com recursos de segurança integrados e ferramentas de moderação."
+      },
+      "communityGuidelines": {
+        "title": "Diretrizes da Comunidade",
+        "description": "Padrões comunitários fortes com recursos de denúncia e bloqueio para garantir um ambiente seguro."
+      },
+      "meaningfulConnections": {
+        "title": "Conexões Significativas",
+        "description": "Foco na qualidade sobre quantidade com correspondência cuidadosa e iniciadores de conversa."
+      }
+    },
+    "safety": {
+      "title": "Sua Segurança é Nossa Prioridade",
+      "subtitle": "Construído com privacidade e segurança no núcleo",
+      "anonymousByDesign": {
+        "title": "Anônimo por Design",
+        "description": "Sua identidade real permanece privada até você escolher compartilhá-la. Nenhuma informação pessoal é necessária para começar a conectar."
+      },
+      "noPhotosNoPressure": {
+        "title": "Sem Fotos, Sem Pressão",
+        "description": "Conecte-se baseado em personalidade e interesses primeiro. Fotos são compartilhadas apenas quando ambas as pessoas estão prontas."
+      },
+      "blockAndReport": {
+        "title": "Bloquear e Denunciar",
+        "description": "Ferramentas de segurança fáceis de usar para bloquear usuários inadequados e denunciar comportamento preocupante à nossa equipe de moderação."
+      },
+      "support247": {
+        "title": "Suporte 24/7",
+        "description": "Nossa equipe de segurança está disponível 24 horas por dia para abordar qualquer preocupação e manter uma comunidade positiva."
+      },
+      "safeSpaceGuarantee": "Garantia de Espaço Seguro",
+      "tagline": "Conectando mentes, protegendo corações",
+      "privacyProtection": "Proteção de Privacidade",
+      "encryptedMessages": "Mensagens Criptografadas",
+      "mutualConsent": "Consentimento Mútuo"
+    },
+    "cta": {
+      "title": "Pronto para Conectar Através da Sua Mente?",
+      "subtitle": "Junte-se a milhares que estão encontrando conexões significativas baseadas em personalidade, não em fotos.",
+      "joinNow": "Junte-se ao ConnectMind Agora",
+      "learnMore": "Saiba Mais"
+    }
+  },
+  "home": {
+    "welcome": "Bem-vindo",
+    "subtitle": "Pronto para fazer conexões significativas?",
+    "completeProfile": {
+      "title": "Complete Seu Perfil Anônimo",
+      "description": "Faça nosso quiz de personalidade e adicione seus interesses para começar a encontrar correspondências!",
+      "startQuiz": "Começar Quiz de Personalidade"
+    },
+    "discoverMatches": {
+      "title": "Descobrir Correspondências",
+      "description": "Encontre pessoas que compartilham seus interesses e traços de personalidade.",
+      "readyToMatch": "Pronto para corresponder",
+      "completeProfileFirst": "Complete o perfil primeiro"
+    },
+    "conversations": {
+      "title": "Minhas Conversas",
+      "description": "Continue suas conversas com suas correspondências.",
+      "activeChats": "chats ativos"
+    },
+    "stats": {
+      "matches": "Correspondências",
+      "conversations": "Conversas",
+      "profileComplete": "Perfil Completo"
+    },
+    "tips": {
+      "title": "Dicas para Melhores Conexões",
+      "completeQuiz": "Complete seu quiz de personalidade para melhores correspondências",
+      "beAuthentic": "Seja autêntico em suas conversas - personalidade importa mais que fotos",
+      "buildTrust": "Reserve tempo para construir confiança antes de revelar informações pessoais"
+    }
+  },
+  "quiz": {
+    "title": "Quiz ConnectMind",
+    "steps": {
+      "basicInfo": {
+        "title": "Informações Básicas",
+        "description": "Conte-nos sobre você"
+      },
+      "interests": {
+        "title": "Interesses",
+        "description": "Do que você é apaixonado?"
+      },
+      "personality": {
+        "title": "Personalidade",
+        "description": "Ajude-nos a entender quem você é"
+      },
+      "valuesLifestyle": {
+        "title": "Valores e Estilo de Vida",
+        "description": "O que é importante para você?"
+      }
+    },
+    "basicInfo": {
+      "anonymousName": {
+        "label": "Nome Anônimo",
+        "placeholder": "ex., LeitorMisterioso, FilósofoLivros"
+      },
+      "bio": {
+        "label": "Biografia",
+        "placeholder": "Conte-nos sobre você, seus interesses e o que procura em conexões...",
+        "charactersCount": "caracteres"
+      },
+      "age": {
+        "label": "Idade"
+      },
+      "location": {
+        "label": "Localização (Geral)",
+        "placeholder": "ex., São Paulo, Lisboa"
+      }
+    },
+    "interests": {
+      "title": "Selecione Seus Interesses",
+      "description": "Escolha de 3 a 10 interesses que melhor representam você"
+    },
+    "personality": {
+      "title": "Traços de Personalidade",
+      "extroversion": {
+        "question": "Como você descreveria sua energia social?",
+        "introverted": "Introvertido - Prefiro grupos menores e ambientes mais silenciosos",
+        "balanced": "Equilibrado - Gosto tanto de tempo social quanto silencioso",
+        "extroverted": "Extrovertido - Prospero em situações sociais e grupos grandes"
+      },
+      "openness": {
+        "question": "Quão aberto você é a novas experiências?",
+        "traditional": "Prefiro experiências familiares e rotinas",
+        "moderate": "Gosto de algumas experiências novas mantendo rotinas",
+        "adventurous": "Busco ativamente experiências novas e criativas"
+      },
+      "conscientiousness": {
+        "question": "Quão organizado e disciplinado você é?",
+        "flexible": "Sou espontâneo e vou com o fluxo",
+        "balanced": "Equilibro planejamento com espontaneidade",
+        "organized": "Sou muito organizado e orientado a objetivos"
+      }
+    },
+    "values": {
+      "title": "Seus Valores",
+      "description": "O que é mais importante para você?",
+      "options": ["Família", "Carreira", "Aventura", "Estabilidade", "Criatividade", "Saúde", "Comunidade", "Aprendizado", "Espiritualidade", "Independência"]
+    },
+    "lifestyle": {
+      "title": "Seu Estilo de Vida",
+      "description": "Como você prefere passar seu tempo?",
+      "options": ["Madrugador", "Coruja Noturna", "Caseiro", "Borboleta Social", "Entusiasta do Fitness", "Amante da Comida", "Viajante", "Minimalista", "Especialista em Tecnologia", "Amante da Natureza"]
+    },
+    "complete": "Completar Perfil"
+  },
+  "matches": {
+    "title": "Descobrir Correspondências",
+    "noMoreMatches": {
+      "title": "Não Há Mais Correspondências",
+      "description": "Volte mais tarde para mais conexões potenciais, ou atualize seu perfil para melhorar a correspondência.",
+      "backToHome": "Voltar ao Início"
+    },
+    "compatibility": "Compatibilidade",
+    "yearsOld": "anos"
+  },
+  "chat": {
+    "online": "Online",
+    "revealPhotos": "Revelar Fotos?",
+    "startConversation": {
+      "title": "Comece Sua Conversa",
+      "description": "Envie uma mensagem para quebrar o gelo! Lembre-se, isso é sobre conhecer as mentes um do outro primeiro."
+    },
+    "typePlaceholder": "Digite uma mensagem...",
+    "photoReveal": {
+      "title": "Pronto para Compartilhar Fotos?",
+      "description": "Tanto você quanto {{name}} precisam concordar em revelar fotos.",
+      "builtConnection": "Você construiu uma ótima conexão através da conversa",
+      "secureSharing": "Suas fotos são compartilhadas de forma segura e privada",
+      "notYet": "Ainda Não",
+      "requestReveal": "Solicitar Revelação"
+    }
+  },
+  "messages": {
+    "itsAMatch": "É uma Correspondência! 🎉",
+    "matchDescription": "Vocês dois se gostaram! Comece a conversar agora.",
+    "liked": "Curtiu!",
+    "likedDescription": "Se eles te curtirem de volta, vocês terão uma correspondência.",
+    "profileCreated": "Perfil Criado!",
+    "profileCreatedDescription": "Seu perfil anônimo está completo. Comece a descobrir correspondências!",
+    "photoRevealRequested": "Solicitação de Revelação de Foto",
+    "photoRevealDescription": "Notificaremos você quando eles responderem à sua solicitação.",
+    "unauthorized": "Não Autorizado",
+    "unauthorizedDescription": "Você foi desconectado. Fazendo login novamente...",
+    "error": "Erro",
+    "failedToCreateProfile": "Falha ao criar perfil. Tente novamente.",
+    "failedToLikeUser": "Falha ao curtir usuário. Tente novamente."
+  },
+  "language": {
+    "changeLanguage": "Mudar Idioma",
+    "english": "English",
+    "spanish": "Español",
+    "portuguese": "Português"
+  }
+}

@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* DIVAD Futuristic Color Palette */
+  --divad-primary: hsl(262, 83%, 58%); /* violet-600 - AI/Tech purple */
+  --divad-secondary: hsl(217, 91%, 60%); /* blue-500 - Future blue */
+  --divad-accent: hsl(142, 71%, 45%); /* emerald-500 - AI green */
+  --divad-neutral: hsl(215, 20%, 65%); /* slate-500 */
+  --divad-gradient-start: hsl(262, 83%, 58%);
+  --divad-gradient-end: hsl(217, 91%, 60%);
+  --divad-neon: hsl(142, 71%, 45%);
+  
+  /* Light theme - Futuristic */
+  --background: hsl(210, 40%, 98%); /* Clean light background */
+  --foreground: hsl(222, 47%, 11%); /* Dark text */
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(222, 47%, 11%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(222, 47%, 11%);
+  --primary: hsl(262, 83%, 58%); /* DIVAD purple */
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(217, 91%, 60%); /* DIVAD blue */
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215, 20%, 65%);
+  --accent: hsl(142, 71%, 45%); /* DIVAD green */
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(210, 40%, 96%);
+  --ring: hsl(262, 83%, 58%);
+  --chart-1: hsl(262, 83%, 58%);
+  --chart-2: hsl(217, 91%, 60%);
+  --chart-3: hsl(142, 71%, 45%);
+  --chart-4: hsl(281, 83%, 66%);
+  --chart-5: hsl(334, 82%, 59%);
+  --sidebar: hsl(210, 40%, 98%);
+  --sidebar-foreground: hsl(222, 47%, 11%);
+  --sidebar-primary: hsl(262, 83%, 58%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(210, 40%, 96%);
+  --sidebar-accent-foreground: hsl(262, 83%, 58%);
+  --sidebar-border: hsl(214, 32%, 91%);
+  --sidebar-ring: hsl(262, 83%, 58%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'Menlo', monospace;
+  --radius: 0.75rem;
+}
+
+.dark {
+  /* Dark theme - Futuristic DIVAD */
+  --background: hsl(222, 47%, 8%); /* Deep dark background */
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(222, 47%, 11%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(222, 47%, 11%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(262, 83%, 68%); /* Brighter DIVAD purple for dark */
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(217, 91%, 70%); /* Brighter DIVAD blue for dark */
+  --secondary-foreground: hsl(222, 47%, 8%);
+  --muted: hsl(215, 27%, 17%);
+  --muted-foreground: hsl(215, 20%, 65%);
+  --accent: hsl(142, 71%, 55%); /* Brighter DIVAD green for dark */
+  --accent-foreground: hsl(222, 47%, 8%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(215, 27%, 17%);
+  --input: hsl(215, 27%, 17%);
+  --ring: hsl(262, 83%, 68%);
+  --sidebar: hsl(222, 47%, 8%);
+  --sidebar-foreground: hsl(210, 40%, 98%);
+  --sidebar-primary: hsl(262, 83%, 68%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(215, 27%, 17%);
+  --sidebar-accent-foreground: hsl(262, 83%, 68%);
+  --sidebar-border: hsl(215, 27%, 17%);
+  --sidebar-ring: hsl(262, 83%, 68%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, var(--accent), #f97316);
+}
+
+.glass-effect {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* DIVAD Futuristic Effects */
+.divad-gradient {
+  background: linear-gradient(135deg, hsl(var(--divad-primary)) 0%, hsl(var(--divad-secondary)) 100%);
+}
+
+.divad-glow {
+  box-shadow: 0 0 20px hsl(var(--divad-primary) / 0.3);
+}
+
+.divad-neon-text {
+  color: hsl(var(--divad-neon));
+  text-shadow: 0 0 10px hsl(var(--divad-neon) / 0.5);
+}
+
+.divad-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.divad-hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.divad-hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px hsl(var(--divad-primary) / 0.15);
+}
+
+.divad-pulse {
+  animation: divad-pulse 2s infinite;
+}
+
+@keyframes divad-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.divad-slide-up {
+  animation: divad-slide-up 0.6s ease-out;
+}
+
+@keyframes divad-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

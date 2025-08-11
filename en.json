@@ -1,0 +1,263 @@
+{
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "welcome": "Welcome",
+    "getStarted": "Get Started",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "logout": "Logout",
+    "settings": "Settings"
+  },
+  "nav": {
+    "howItWorks": "How it Works",
+    "features": "Features",
+    "safety": "Safety"
+  },
+  "landing": {
+    "hero": {
+      "title": "AI-Powered Connections for the Future",
+      "subtitle": "DIVAD uses advanced artificial intelligence to match you based on personality and shared interests. Connect authentically, reveal yourself when ready.",
+      "startMatching": "Start AI Matching",
+      "watchDemo": "See AI in Action"
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Simple steps to meaningful connections",
+      "step1": {
+        "title": "Anonymous Profile",
+        "description": "Create your profile with interests and personality traits. No photos required - your mind is what matters."
+      },
+      "step2": {
+        "title": "Smart Matching",
+        "description": "Our algorithm matches you based on personality compatibility and shared interests, not appearance."
+      },
+      "step3": {
+        "title": "Safe Conversations",
+        "description": "Chat safely and reveal photos only when both people are ready. Build trust through meaningful conversations."
+      }
+    },
+    "features": {
+      "title": "Built for Meaningful Connections",
+      "subtitle": "Features designed to prioritize personality over appearance",
+      "anonymousProfiles": {
+        "title": "Anonymous Profiles",
+        "description": "Start conversations without the pressure of physical appearance. Let your personality shine first."
+      },
+      "personalityMatching": {
+        "title": "Personality Matching",
+        "description": "Advanced algorithm that matches based on interests, values, and personality compatibility."
+      },
+      "mutualConsent": {
+        "title": "Mutual Consent",
+        "description": "Photos are revealed only when both people agree. Build trust before sharing personal details."
+      },
+      "secureMessaging": {
+        "title": "Secure Messaging",
+        "description": "End-to-end encrypted conversations with built-in safety features and moderation tools."
+      },
+      "communityGuidelines": {
+        "title": "Community Guidelines",
+        "description": "Strong community standards with reporting and blocking features to ensure a safe environment."
+      },
+      "meaningfulConnections": {
+        "title": "Meaningful Connections",
+        "description": "Focus on quality over quantity with thoughtful matching and conversation starters."
+      }
+    },
+    "safety": {
+      "title": "Your Safety is Our Priority",
+      "subtitle": "Built with privacy and safety at the core",
+      "anonymousByDesign": {
+        "title": "Anonymous by Design",
+        "description": "Your real identity stays private until you choose to share it. No personal information is required to start connecting."
+      },
+      "noPhotosNoPressure": {
+        "title": "No Photos, No Pressure",
+        "description": "Connect based on personality and interests first. Photos are only shared when both people are ready."
+      },
+      "blockAndReport": {
+        "title": "Block & Report",
+        "description": "Easy-to-use safety tools to block inappropriate users and report concerning behavior to our moderation team."
+      },
+      "support247": {
+        "title": "24/7 Support",
+        "description": "Our safety team is available around the clock to address any concerns and maintain a positive community."
+      },
+      "safeSpaceGuarantee": "Safe Space Guarantee",
+      "tagline": "Connecting minds, protecting hearts",
+      "privacyProtection": "Privacy Protection",
+      "encryptedMessages": "Encrypted Messages",
+      "mutualConsent": "Mutual Consent"
+    },
+    "cta": {
+      "title": "Ready to Connect Through Your Mind?",
+      "subtitle": "Join thousands who are finding meaningful connections based on personality, not photos.",
+      "joinNow": "Join ConnectMind Now",
+      "learnMore": "Learn More"
+    }
+  },
+  "home": {
+    "welcome": "Welcome",
+    "subtitle": "Ready to make meaningful connections?",
+    "completeProfile": {
+      "title": "Complete Your Anonymous Profile",
+      "description": "Take our personality quiz and add your interests to start getting matched!",
+      "startQuiz": "Start Personality Quiz"
+    },
+    "discoverMatches": {
+      "title": "Discover Matches",
+      "description": "Find people who share your interests and personality traits.",
+      "readyToMatch": "Ready to match",
+      "completeProfileFirst": "Complete profile first"
+    },
+    "conversations": {
+      "title": "My Conversations",
+      "description": "Continue your conversations with your matches.",
+      "activeChats": "active chats"
+    },
+    "stats": {
+      "matches": "Matches",
+      "conversations": "Conversations",
+      "profileComplete": "Profile Complete"
+    },
+    "tips": {
+      "title": "Tips for Better Connections",
+      "completeQuiz": "Complete your personality quiz for better matches",
+      "beAuthentic": "Be authentic in your conversations - personality matters more than photos",
+      "buildTrust": "Take time to build trust before revealing personal information"
+    }
+  },
+  "quiz": {
+    "title": "ConnectMind Quiz",
+    "steps": {
+      "basicInfo": {
+        "title": "Basic Info",
+        "description": "Tell us about yourself"
+      },
+      "interests": {
+        "title": "Interests",
+        "description": "What are you passionate about?"
+      },
+      "personality": {
+        "title": "Personality",
+        "description": "Help us understand who you are"
+      },
+      "valuesLifestyle": {
+        "title": "Values & Lifestyle",
+        "description": "What matters to you?"
+      }
+    },
+    "basicInfo": {
+      "anonymousName": {
+        "label": "Anonymous Name",
+        "placeholder": "e.g., MysteryReader, BookwormPhilosopher"
+      },
+      "bio": {
+        "label": "Bio",
+        "placeholder": "Tell us about yourself, your interests, and what you're looking for in connections...",
+        "charactersCount": "characters"
+      },
+      "age": {
+        "label": "Age"
+      },
+      "location": {
+        "label": "Location (General)",
+        "placeholder": "e.g., New York, London"
+      }
+    },
+    "interests": {
+      "title": "Select Your Interests",
+      "description": "Choose 3-10 interests that best represent you"
+    },
+    "personality": {
+      "title": "Personality Traits",
+      "extroversion": {
+        "question": "How would you describe your social energy?",
+        "introverted": "Introverted - I prefer smaller groups and quieter settings",
+        "balanced": "Balanced - I enjoy both social and quiet time",
+        "extroverted": "Extroverted - I thrive in social situations and large groups"
+      },
+      "openness": {
+        "question": "How open are you to new experiences?",
+        "traditional": "I prefer familiar experiences and routines",
+        "moderate": "I enjoy some new experiences while keeping routines",
+        "adventurous": "I actively seek new and creative experiences"
+      },
+      "conscientiousness": {
+        "question": "How organized and disciplined are you?",
+        "flexible": "I'm spontaneous and go with the flow",
+        "balanced": "I balance planning with spontaneity",
+        "organized": "I'm highly organized and goal-oriented"
+      }
+    },
+    "values": {
+      "title": "Your Values",
+      "description": "What's most important to you?",
+      "options": ["Family", "Career", "Adventure", "Stability", "Creativity", "Health", "Community", "Learning", "Spirituality", "Independence"]
+    },
+    "lifestyle": {
+      "title": "Your Lifestyle",
+      "description": "How do you prefer to spend your time?",
+      "options": ["Early Bird", "Night Owl", "Homebody", "Social Butterfly", "Fitness Enthusiast", "Foodie", "Traveler", "Minimalist", "Tech Savvy", "Nature Lover"]
+    },
+    "complete": "Complete Profile"
+  },
+  "matches": {
+    "title": "Discover Matches",
+    "noMoreMatches": {
+      "title": "No More Matches",
+      "description": "Check back later for more potential connections, or update your profile to improve matching.",
+      "backToHome": "Back to Home"
+    },
+    "compatibility": "Compatibility",
+    "yearsOld": "years old"
+  },
+  "chat": {
+    "online": "Online",
+    "revealPhotos": "Reveal Photos?",
+    "startConversation": {
+      "title": "Start Your Conversation",
+      "description": "Send a message to break the ice! Remember, this is about getting to know each other's minds first."
+    },
+    "typePlaceholder": "Type a message...",
+    "photoReveal": {
+      "title": "Ready to Share Photos?",
+      "description": "Both you and {{name}} need to agree to reveal photos.",
+      "builtConnection": "You've built a great connection through conversation",
+      "secureSharing": "Your photos are shared securely and privately",
+      "notYet": "Not Yet",
+      "requestReveal": "Request Reveal"
+    }
+  },
+  "messages": {
+    "itsAMatch": "It's a Match! 🎉",
+    "matchDescription": "You both liked each other! Start chatting now.",
+    "liked": "Liked!",
+    "likedDescription": "If they like you back, you'll get a match.",
+    "profileCreated": "Profile Created!",
+    "profileCreatedDescription": "Your anonymous profile is now complete. Start discovering matches!",
+    "photoRevealRequested": "Photo Reveal Requested",
+    "photoRevealDescription": "We'll notify you when they respond to your request.",
+    "unauthorized": "Unauthorized",
+    "unauthorizedDescription": "You are logged out. Logging in again...",
+    "error": "Error",
+    "failedToCreateProfile": "Failed to create profile. Please try again.",
+    "failedToLikeUser": "Failed to like user. Please try again."
+  },
+  "language": {
+    "changeLanguage": "Change Language",
+    "english": "English",
+    "spanish": "Español",
+    "portuguese": "Português"
+  }
+}
